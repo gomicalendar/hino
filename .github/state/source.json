@@ -11,8 +11,20 @@
       "r8.osakaue.pdf": "17ce5761755390c04e961885b8fe0726810b2b3ff962231ead1e94d3c42b6ee8",
       "r8.tamadaira.pdf": "ad653daab397ca7baa5131ed26f26e73e799cf5d9d5a891e8d06f747ae79eae5",
       "r8.toyoda.pdf": "78c833f9f95dba032e119c43baed8bf00f451f90269d0487c5b7d5fc05eadbcf"
+    },
+    "r9": {
+      "r9.higashihirayama.pdf": "81a7b0b2d91be50e7ccbd85302464a5c9b130f3a60acaf68b3ed52b1a1869e02",
+      "r9.hinohonmachi.pdf": "d22db3703708b8513c4e4cfa0f37af7b8f13dae2e361bcf403f9af4ac69a8c23",
+      "r9.hirayama.pdf": "47eaeea7a2a282494af2d6be0dea252c58d189f3759f485e3b509af7cb40df26",
+      "r9.kamida.pdf": "0e71d32f5d4177ce11c7aa69520b5524d4b83cf4588d6bd46ef0005f209fb22d",
+      "r9.minamidaira.pdf": "d4aa129ef33af35ab4af8267955a70ee953fe39b9553baf5978411496bc2b416",
+      "r9.mogusa.pdf": "8cc4fd687508ac09da181b35dd5793a348e4063ecc44d807fcda3e513b08e527",
+      "r9.ochikawa.pdf": "4076d1f4c7efca5adf9ad87d5afd0195c5a206282e7f77d6fab7c081121e063a",
+      "r9.osakaue.pdf": "dc52365353b1fd9f4b7da7b9ea5198f9c4c93f8316f23c9e0f3475457cc597ef",
+      "r9.tamadaira.pdf": "2db47a8125f88e8814b909cda0bdb48e62a4c9426312a8f4eb9ada61d252d867",
+      "r9.toyoda.pdf": "11c6a4db08007d45ed32ae4f587a701ce54d401935c36b277df2afe1c6b5b42f"
     }
   },
   "converter": "918083f8210ac6450fff1a34b51934f7ddf66ff4053b0d461c153fac6eb8057c",
-  "generated_at": "2026-08-18T21:45:07+00:00"
+  "generated_at": "2026-12-21T00:33:19+00:00"
 }
