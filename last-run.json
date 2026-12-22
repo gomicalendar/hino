@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-21T09:33:19+09:00",
-  "result": "updated",
-  "detail": "[OK] .github/state/source.json",
+  "run_at": "2026-12-22T11:46:08+09:00",
+  "result": "ok",
+  "detail": "変更なし（前回と同じ PDF・同じ変換スクリプトです）",
   "editions": [
     "r8",
     "r9"
   ],
-  "run_url": "https://github.com/gomicalendar/hino/actions/runs/50701516034"
+  "run_url": "https://github.com/gomicalendar/hino/actions/runs/50956937373"
 }
