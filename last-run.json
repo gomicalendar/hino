@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-25T10:29:25+09:00",
+  "run_at": "2026-12-26T10:25:45+09:00",
   "result": "ok",
   "detail": "変更なし（前回と同じ PDF・同じ変換スクリプトです）",
   "editions": [
     "r8",
     "r9"
   ],
-  "run_url": "https://github.com/gomicalendar/hino/actions/runs/51701977435"
+  "run_url": "https://github.com/gomicalendar/hino/actions/runs/51877283599"
 }
